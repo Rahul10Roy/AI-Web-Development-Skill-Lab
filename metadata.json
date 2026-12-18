@@ -1,0 +1,6 @@
+{
+  "name": "Logic Gate Truth Table Builder",
+  "description": "Interactive Boolean algebra parser, truth table generator, canonical SOP/POS analyzer, and SVG logic gate circuit visualizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
